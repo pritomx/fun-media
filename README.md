@@ -12,3 +12,11 @@ Owner's decision (Dec 6 2026): public repo, the same items and the same prices i
 
 Each game: copy fun.json + media into its Resources at build time (offline play), read prices/off from fun.json on its server, and may stream items it does not bundle from the raw URL.
 Economy alignment (starting coins, daily, wheel, ads, fees, shop tiers, IAP packs, offers): see `ECONOMY.md` once agreed.
+
+## For each game's agent (Mama Ludu, Mama Carrom, Mama 29)
+The owner asked for all three games' shops and economy to be combined (Dec 6 2026):
+1. Fun tab = Sounds | Movies from this repo: same items, same ids, same prices (fun.json). Copy the media and fun.json in at build time; your server reads fun.json for price/free/off.
+   Mama 29's copy step is `Tools/fun_sync.py` in the TwentyNine project; reuse it.
+2. The same starting coins, daily streak, wheel, rewarded-ad rewards and caps, table fees and prizes, tiered shop prices, IAP packs (coins, starter, no ads, VIP, first purchase double) and offer types.
+   The agreed numbers go in `ECONOMY.md` here (Mama Ludu's values are the reference).
+3. Never push media that is not already in all games without the owner's word.

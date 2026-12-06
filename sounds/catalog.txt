@@ -1,0 +1,100 @@
+# Sound reactions (SoundClips): N|English name[|bn]. "bn": a Bangla line (listed first in the shop). N is the sound's number for good (snd_N.ogg); never reuse a number.
+# Prices and which ones are on: the server's sounds.json. Source: Tools/sounds/list.txt (myinstants.com, cut and levelled by Tools/sounds/process.py).
+0|Fahhh
+1|Vine Boom
+2|Bruh
+3|Huh?
+4|Oof
+5|Punch
+6|Fart
+7|Shocked
+8|Oh My God
+9|Aayein?
+10|Quack
+11|Dun Dun Dun
+12|Moments Later
+13|Fail
+14|Anime Wow
+15|Among Us
+16|Haha Laugh
+17|Cat Laugh
+18|Baby Laugh
+19|Chicken Scream
+20|Gop Gop Gop|bn
+21|Oh No No No
+22|Bolen Ki|bn
+23|Goriber Bhalo Acho?|bn
+24|Rag Korla?|bn
+25|Ekbar Dhoka Khaichi|bn
+26|Amar Vul Hoyeche|bn
+27|Ki Kore|bn
+28|Maaf Koira Dilam|bn
+29|Crickets
+30|Chipmunk Laugh
+31|Yooooo
+32|Abeg Kaj Korse|bn
+33|Tomra Sobai Kemon Acho?|bn
+34|Mathay Nosto Mama|bn
+35|Help Me!
+36|Record Scratch
+37|Error
+38|Whip
+39|Woof
+40|3, 2, 1, Go!
+41|Wow
+42|Sus
+43|Wait, What?
+44|Money Money
+45|Errou!
+46|Tudum
+47|Bogos Binted?
+48|EZ
+49|Shocking!
+50|Emotional Damage
+51|Sad Violin
+52|Airhorn
+53|Nope
+54|Suspense
+55|Laugh Track
+56|FBI Open Up
+57|Mission Failed
+58|Victory Fanfare
+59|Sad Trombone
+60|Boing
+61|Drum Roll
+62|Ba Dum Tss
+63|Wasted
+64|Bonk
+65|Wilhelm Scream
+66|Alert!
+67|Loser Horn
+68|Ta-da!
+69|Applause
+70|Our Table!
+71|Sheesh
+72|Nani?!
+73|Crowd Gasp
+74|Aww
+75|Run!
+76|Ei Tomra Kemon Aso?|bn
+77|Mountain Dew Voyer Gola|bn
+78|Shakchunni Laugh|bn
+79|Tomar Kache Bichar Dilam|bn
+80|Ami Bishwas Kori Na|bn
+81|Amar Ashol Porichoy|bn
+82|Bhombola|bn
+83|Dudu Khao|bn
+84|Osombhob Ke Shombhob|bn
+85|10 Ta 20 Ta|bn
+86|Baaaah!|bn
+87|O Ki Lagche!|bn
+88|Nokol Ar Hobe Na|bn
+89|Ekta Mittha Bolle|bn
+90|Amar Valo Lage Na|bn
+91|Ajke Amar Mon Valo Nei|bn
+92|Tumi Khub Sundor|bn
+93|Eta Tumi Age Bolbana|bn
+94|Salam Dao Salami Nao|bn
+95|Hatima Tim Tim|bn
+96|Ei Vaiya|bn
+97|Tui Beshi Janos|bn

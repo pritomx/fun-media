@@ -1,0 +1,1116 @@
+{
+ "version": 1,
+ "all_off": false,
+ "note": "Shared Fun shop for Mama 29, Mama Ludu and Mama Carrom. ids are permanent: never reuse or renumber; remove an item by setting off=true (servers hide it and refund buyers).",
+ "sounds": [
+  {
+   "id": 0,
+   "en": "Fahhh",
+   "price": 0,
+   "free": true,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 1,
+   "en": "Vine Boom",
+   "price": 0,
+   "free": true,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 2,
+   "en": "Bruh",
+   "price": 0,
+   "free": true,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 3,
+   "en": "Huh?",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 4,
+   "en": "Oof",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 5,
+   "en": "Punch",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 6,
+   "en": "Fart",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 7,
+   "en": "Shocked",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 8,
+   "en": "Oh My God",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 9,
+   "en": "Aayein?",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 10,
+   "en": "Quack",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 11,
+   "en": "Dun Dun Dun",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 12,
+   "en": "Moments Later",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 13,
+   "en": "Fail",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 14,
+   "en": "Anime Wow",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 15,
+   "en": "Among Us",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 16,
+   "en": "Haha Laugh",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 17,
+   "en": "Cat Laugh",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 18,
+   "en": "Baby Laugh",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 19,
+   "en": "Chicken Scream",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 20,
+   "en": "Gop Gop Gop",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 21,
+   "en": "Oh No No No",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 22,
+   "en": "Bolen Ki",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 23,
+   "en": "Goriber Bhalo Acho?",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 24,
+   "en": "Rag Korla?",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 25,
+   "en": "Ekbar Dhoka Khaichi",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 26,
+   "en": "Amar Vul Hoyeche",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 27,
+   "en": "Ki Kore",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 28,
+   "en": "Maaf Koira Dilam",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 29,
+   "en": "Crickets",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 30,
+   "en": "Chipmunk Laugh",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 31,
+   "en": "Yooooo",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 32,
+   "en": "Abeg Kaj Korse",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 33,
+   "en": "Tomra Sobai Kemon Acho?",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 34,
+   "en": "Mathay Nosto Mama",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 35,
+   "en": "Help Me!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 36,
+   "en": "Record Scratch",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 37,
+   "en": "Error",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 38,
+   "en": "Whip",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 39,
+   "en": "Woof",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 40,
+   "en": "3, 2, 1, Go!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 41,
+   "en": "Wow",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 42,
+   "en": "Sus",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 43,
+   "en": "Wait, What?",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 44,
+   "en": "Money Money",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 45,
+   "en": "Errou!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 46,
+   "en": "Tudum",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 47,
+   "en": "Bogos Binted?",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 48,
+   "en": "EZ",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 49,
+   "en": "Shocking!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 50,
+   "en": "Emotional Damage",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 51,
+   "en": "Sad Violin",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 52,
+   "en": "Airhorn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 53,
+   "en": "Nope",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 54,
+   "en": "Suspense",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 55,
+   "en": "Laugh Track",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 56,
+   "en": "FBI Open Up",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 57,
+   "en": "Mission Failed",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 58,
+   "en": "Victory Fanfare",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 59,
+   "en": "Sad Trombone",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 60,
+   "en": "Boing",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 61,
+   "en": "Drum Roll",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 62,
+   "en": "Ba Dum Tss",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 63,
+   "en": "Wasted",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 64,
+   "en": "Bonk",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 65,
+   "en": "Wilhelm Scream",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 66,
+   "en": "Alert!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 67,
+   "en": "Loser Horn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 68,
+   "en": "Ta-da!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 69,
+   "en": "Applause",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 70,
+   "en": "Our Table!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 71,
+   "en": "Sheesh",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 72,
+   "en": "Nani?!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 73,
+   "en": "Crowd Gasp",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 74,
+   "en": "Aww",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 75,
+   "en": "Run!",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 76,
+   "en": "Ei Tomra Kemon Aso?",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 77,
+   "en": "Mountain Dew Voyer Gola",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 78,
+   "en": "Shakchunni Laugh",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 79,
+   "en": "Tomar Kache Bichar Dilam",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 80,
+   "en": "Ami Bishwas Kori Na",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 81,
+   "en": "Amar Ashol Porichoy",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 82,
+   "en": "Bhombola",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 83,
+   "en": "Dudu Khao",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 84,
+   "en": "Osombhob Ke Shombhob",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 85,
+   "en": "10 Ta 20 Ta",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 86,
+   "en": "Baaaah!",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 87,
+   "en": "O Ki Lagche!",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 88,
+   "en": "Nokol Ar Hobe Na",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 89,
+   "en": "Ekta Mittha Bolle",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 90,
+   "en": "Amar Valo Lage Na",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 91,
+   "en": "Ajke Amar Mon Valo Nei",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 92,
+   "en": "Tumi Khub Sundor",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 93,
+   "en": "Eta Tumi Age Bolbana",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 94,
+   "en": "Salam Dao Salami Nao",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 95,
+   "en": "Hatima Tim Tim",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 96,
+   "en": "Ei Vaiya",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 97,
+   "en": "Tui Beshi Janos",
+   "bn": "bn",
+   "price": 2500,
+   "free": false,
+   "new": false,
+   "off": false
+  }
+ ],
+ "movies": [
+  {
+   "id": 0,
+   "en": "Dhur, bhat e khabo na",
+   "bn": "ধুর, ভাত খাবো না",
+   "mood": "sulk",
+   "price": 0,
+   "free": true,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 1,
+   "en": "Wowww!",
+   "bn": "ওয়াও!",
+   "mood": "joy",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 2,
+   "en": "Eta kivabe shombhob",
+   "bn": "এটা কিভাবে সম্ভব",
+   "mood": "surprise",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 3,
+   "en": "Vung vang",
+   "bn": "ভুংভাং",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 4,
+   "en": "Hae bhai, thik ache 100 percent",
+   "bn": "হ্যাঁ ভাই, ঠিক আছে ১০০ পার্সেন্ট",
+   "mood": "joy",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 5,
+   "en": "Bababa",
+   "bn": "বাবাবা",
+   "mood": "laugh",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 6,
+   "en": "Oshombhob",
+   "bn": "অসম্ভব",
+   "mood": "surprise",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 7,
+   "en": "Aaraaam!",
+   "bn": "আরাম!",
+   "mood": "joy",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 8,
+   "en": "Ganja khawa kul pai na!",
+   "bn": "গাঁজা খাওয়া কুল পায় না!",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 9,
+   "en": "Jibonto kobor debo!",
+   "bn": "জীবন্ত কবর দেবো!",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 10,
+   "en": "Apni ei kaj ki korte paren na!",
+   "bn": "আপনি এই কাজ কি করতে পারেন না!",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 11,
+   "en": "Kaun hai ye log!",
+   "bn": "কৌন হ্যায় ইয়ে লোগ!",
+   "mood": "laugh",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 12,
+   "en": "Chalak na hoile dunia tika kothin",
+   "bn": "চালাক না হইলে দুনিয়ায় টিকা কঠিন",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 13,
+   "en": "Oh shit!",
+   "bn": "ওহ শিট!",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 14,
+   "en": "Kaj ta thik hoy ni",
+   "bn": "কাজটা ঠিক হয়নি",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 15,
+   "en": "Maro mujhe maro",
+   "bn": "মারো মুঝে মারো",
+   "mood": "laugh",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 16,
+   "en": "Haeeeaaa!",
+   "bn": "হায়ায়ায়া!",
+   "mood": "laugh",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 17,
+   "en": "Ami bishshash kori na",
+   "bn": "আমি বিশ্বাস করি না",
+   "mood": "surprise",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 18,
+   "en": "Naaaaa!",
+   "bn": "নাআআআ!",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 19,
+   "en": "Kono kotha yaar!",
+   "bn": "কোনো কথা ইয়ার!",
+   "mood": "joy",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 20,
+   "en": "Thappor e baper nam!",
+   "bn": "থাপ্পড়ে বাপের নাম!",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 21,
+   "en": "Ei opoman ami shojjo korbo na!",
+   "bn": "এই অপমান আমি সহ্য করবো না!",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 22,
+   "en": "Etao shombhob",
+   "bn": "এটাও সম্ভব",
+   "mood": "surprise",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 23,
+   "en": "Chokher panite buk bhaisha jay",
+   "bn": "চোখের পানিতে বুক ভাইসা যায়",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 24,
+   "en": "Ki manush re baba, chi",
+   "bn": "কি মানুষ রে বাবা, ছি",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 25,
+   "en": "Ki muhabbat ahare",
+   "bn": "কি মুহাব্বত আহারে",
+   "mood": "laugh",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 26,
+   "en": "Ei Baccha!!!",
+   "bn": "এই বাচ্চা!!!",
+   "mood": "taunt",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 27,
+   "en": "Hashi khushir din shesh!",
+   "bn": "হাসি খুশির দিন শেষ!",
+   "mood": "sulk",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  },
+  {
+   "id": 28,
+   "en": "Rockstar!",
+   "bn": "রকস্টার!",
+   "mood": "joy",
+   "price": 6000,
+   "free": false,
+   "new": false,
+   "off": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# N|English name|Bangla name  (N is permanent, never reuse a number). Add clips with Tools/add_clip.py
+# A fourth field is the mood, for the computer players: taunt, sulk, joy, laugh or surprise (N|English|Bangla|mood).
+# Without one a clip is used at any happy or cheeky moment.
+0|Dhur, bhat e khabo na|ধুর, ভাত খাবো না|sulk
+1|Wowww!|ওয়াও!|joy
+2|Eta kivabe shombhob|এটা কিভাবে সম্ভব|surprise
+3|Vung vang|ভুংভাং|taunt
+4|Hae bhai, thik ache 100 percent|হ্যাঁ ভাই, ঠিক আছে ১০০ পার্সেন্ট|joy
+5|Bababa|বাবাবা|laugh
+6|Oshombhob|অসম্ভব|surprise
+7|Aaraaam!|আরাম!|joy
+8|Ganja khawa kul pai na!|গাঁজা খাওয়া কুল পায় না!|taunt
+9|Jibonto kobor debo!|জীবন্ত কবর দেবো!|taunt
+10|Apni ei kaj ki korte paren na!|আপনি এই কাজ কি করতে পারেন না!|sulk
+11|Kaun hai ye log!|কৌন হ্যায় ইয়ে লোগ!|laugh
+12|Chalak na hoile dunia tika kothin|চালাক না হইলে দুনিয়ায় টিকা কঠিন|taunt
+13|Oh shit!|ওহ শিট!|sulk
+14|Kaj ta thik hoy ni|কাজটা ঠিক হয়নি|sulk
+15|Maro mujhe maro|মারো মুঝে মারো|laugh
+16|Haeeeaaa!|হায়ায়ায়া!|laugh
+17|Ami bishshash kori na|আমি বিশ্বাস করি না|surprise
+18|Naaaaa!|নাআআআ!|sulk
+19|Kono kotha yaar!|কোনো কথা ইয়ার!|joy
+20|Thappor e baper nam!|থাপ্পড়ে বাপের নাম!|taunt
+21|Ei opoman ami shojjo korbo na!|এই অপমান আমি সহ্য করবো না!|sulk
+22|Etao shombhob|এটাও সম্ভব|surprise
+23|Chokher panite buk bhaisha jay|চোখের পানিতে বুক ভাইসা যায়|sulk
+24|Ki manush re baba, chi|কি মানুষ রে বাবা, ছি|taunt
+25|Ki muhabbat ahare|কি মুহাব্বত আহারে|laugh
+26|Ei Baccha!!!|এই বাচ্চা!!!|taunt
+27|Hashi khushir din shesh!|হাসি খুশির দিন শেষ!|sulk
+28|Rockstar!|রকস্টার!|joy
